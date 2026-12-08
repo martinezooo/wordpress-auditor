@@ -1,5 +1,7 @@
 # wordpress-auditor
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/martinezooo)
+
 A focused WordPress / WooCommerce security auditor for **authorized assessments**.
 It tests WordPress-specific behaviors, not plugin-version CVEs or generic XSS,
 SQL injection and IDOR payloads.
@@ -428,3 +430,7 @@ separate channels; a status difference alone is not a bypass.
 The direct-access probe (`WP-71`) and its triggered source-backup branch (`WP-72`)
 use GET only (no `wp-mail.php`/`wp-cron.php`), run in the default smart scan from a
 150-request budget and share a strict budget of about 1/8 of the full scan.
+
+## Support development
+
+If you find this project useful, you can [support my work through GitHub Sponsors](https://github.com/sponsors/martinezooo). Your support helps me spend more time maintaining and improving the tools I share through Hack-jitsu. Stars, bug reports and contributions are welcome too.
